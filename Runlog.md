@@ -11,7 +11,7 @@ The run range is inclusive, e.g. "1234-1238" would include both run 1234 and 123
 | 2333-2354 | Ca40 + Ni58 at 56 MeV/u | in | NW+MB OR HiRA+MB | |
 | 2357-2376 | Ca40 + Sn112 at 56 MeV/u | in | NW+MB OR HiRA+MB | |
 | 2378-2394 | Ca40 + Ni58 at 56 MeV/u | in | NW+MB OR HiRA+MB | |
-| 2529-2545 | Ca40 + Sn124 at 56 MeV/u | in | NW+MB OR HiRA+MB | |
+| 2529, 2531-2545 | Ca40 + Sn124 at 56 MeV/u | in | NW+MB OR HiRA+MB | 2530 dropped: Low statistics |
 | 2614-2630 | Ca40 + Sn112 at 140 MeV/u | in | NW+MB OR HiRA+MB | DSS Live was incorrectly firing ~10 times more _before_ run 2629. |
 | 2633-2656 | Ca40 + Ni58 at 140 MeV/u | out | NW+MB | 2632 dropped: "_The beam intensity is currently unstable because of beam adjustments. HiRA discriminators still on for this run. Run stopped early to turn off HiRA discr._" |
 | 2711-2721 | Ca40 + Sn124 at 140 MeV/u | out | NW+MB OR HiRA+MB, RF | 2710 dropped: Low statistics
