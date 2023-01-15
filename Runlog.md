@@ -15,7 +15,7 @@ The run range is inclusive, e.g. "1234-1238" would include both run 1234 and 123
 | 2570-2588 | Ca40 + Ni58 at 140 MeV/u | in | NW+MB OR HiRA+MB | |
 | 2591-2611 | Ca40 + Ni58 at 140 MeV/u | in | NW+MB OR HiRA+MB | |
 | 2614-2630 | Ca40 + Sn112 at 140 MeV/u | in | NW+MB OR HiRA+MB | DSS Live was incorrectly firing ~10 times more _before_ run 2629. |
-| 2633-2656 | Ca40 + Ni58 at 140 MeV/u | out | NW+MB | 2632 dropped: "_The beam intensity is currently unstable because of beam adjustments. HiRA discriminators still on for this run. Run stopped early to turn off HiRA discr._" |
+| 2633-2656 | Ca40 + Ni58 at 140 MeV/u | out | NW+MB | 2632 dropped: "_The beam intensity is currently unstable because of beam adjustments. HiRA discriminators still on for this run. Run stopped early to turn off HiRA discr._" Unknown blob observed below neutrons in PSD. |
 | 2711-2721 | Ca40 + Sn124 at 140 MeV/u | out | NW+MB OR HiRA+MB, RF | 2710 dropped: Low statistics
 | 2830-2842, 2844-2846, 2848 | Ca40 + Sn112 at 140 MeV/u | in | NW_MB OR HiRA+MB | 2843 dropped: "_In the last part of the run no data in VW qdcs. Problem fixed from the next run._"; 2847: not data run |
 | 2853-2866, 2968, 2870 | Ca40 + Ni58 at 140 MeV/u | in | NW+MB OR HiRA+MB | 2867 and 2869 were broken. |
